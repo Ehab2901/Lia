@@ -1,100 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><link rel="stylesheet" href="style.css">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ONLY FOR YOU MY LOVE</title>
+    <meta name="theme-color" content="#190710">
+    <title>Only for you, my love ❤️</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="flowers">
-    <span>🌹</span>
-    <span>🌸</span>
-    <span>🌷</span>
-    <span>🌹</span>
-    <span>🌺</span>
-    <span>🌸</span>
-    <span>🌷</span>
-    <span>🌹</span>
-</div>
-    <h1>ONLY FOR YOU MY LOVE</h1>
+    <main class="page">
+        <div class="petal-glow" aria-hidden="true"></div>
+        <div class="floating-petals" aria-hidden="true">
+            <span>❧</span><span>♥</span><span>❧</span><span>♥</span>
+            <span>❧</span><span>♥</span><span>❧</span><span>♥</span>
+            <span>❧</span><span>♥</span><span>❧</span><span>♥</span>
+        </div>
 
-    <p>A LITTLE CUTIE PATOTIE SURPRISEEEEE</p>
+        <header class="hero">
+            <p class="eyebrow">A LITTLE CUTIE PATOTIE SURPRISE</p>
+            <h1>ONLY FOR YOU MY LOVE <span aria-hidden="true">♡</span></h1>
+            <p class="intro">A little something made just for you.</p>
+        </header>
 
-    <button onclick="openLetter()">Open My Letter 💌</button>
-<div class="music-player">
-    <p>🎵 CUTIE SONG YA 3OMRIIII</p>
+        <nav class="actions" aria-label="Your surprises">
+            <button class="action-button" id="letter-button" type="button"
+                    aria-controls="letter" aria-expanded="false">
+                Open My Letter <span aria-hidden="true">💌</span>
+            </button>
+            <button class="action-button secondary" id="reminder-button" type="button"
+                    aria-controls="reminder" aria-expanded="false">
+                Open Little Reminder <span aria-hidden="true">💗</span>
+            </button>
+        </nav>
 
-    <iframe
-    src="https://open.spotify.com/embed/track/7nm6DlSzzJTH1rk2e6EgJz"
-    width="320"
-    height="152"
-    frameborder="0"
-    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-    loading="lazy">
-</iframe>
-</div>
-    
-<div id="letter">
-    <h2>My Dasha ❤️</h2>
+        <section class="music-player" aria-label="Music player">
+            <p class="music-title">🎵 CUTIE SONG YA 3OMRIIII</p>
+            <iframe
+                title="A song for you on Spotify"
+                src="https://open.spotify.com/embed/track/7nm6DlSzzJTH1rk2e6EgJz?utm_source=generator"
+                width="100%"
+                height="152"
+                frameborder="0"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy">
+            </iframe>
+        </section>
 
-    <div class="letter-message">
+        <section class="message-card" id="letter" aria-labelledby="letter-title" hidden>
+            <h2 id="letter-title">My Dasha ❤️</h2>
+            <div class="letter-message">
+                <p>
+                    HELLOOOOOOOOOO MY LOVE,<br>
+                    I'm sorry I couldn't get u another gift<br>
+                    but ITS OKAY HERE IS MUCH CUTER<br>
+                    MUEHEHEHEHHE.
+                </p>
+                <p>
+                    I wanted to say thank you for every moment<br>
+                    we have shared this year, for every laugh<br>
+                    we laughed together, for every time we were<br>
+                    happy, for every time u have stood beside me<br>
+                    and supported me, and thank you for ur patience<br>
+                    with me. I REALLY APPRECIATE IT.
+                </p>
+                <p>
+                    Alhamdulillah it's the second year with you<br>
+                    ya 3omri, and inshallah we will do it and<br>
+                    make it forever until we marry.
+                </p>
+                <p>
+                    And may Allah make you my naseeb,<br>
+                    may Allah protect u and be with you,<br>
+                    may Allah guide you to the right way.
+                </p>
+                <p>
+                    And a little reminder:<br>
+                    YOU ARE SO PRETTY LIKE OMG,<br>
+                    and beautiful, smart, cute, such a kind soul,<br>
+                    sweetie cutie.
+                </p>
+                <p>
+                    And u are my everything, 3omri, ro7i,<br>
+                    albi, 3yoni, my world, my other half,<br>
+                    literally my everything.
+                </p>
+                <p>
+                    And in the end I love you so much ya 7ayati<br>
+                    and I pinky promise you to continue my life<br>
+                    forever with you, and I will try my best<br>
+                    to marry you inshallah, and I promise you<br>
+                    it WILL happen.
+                </p>
+                <h3>I love you so much mwah ❤️</h3>
+            </div>
+        </section>
 
-        <p>
-            HELLOOOOOOOOOO MY LOVE,
-            I'm sorry I couldn't get u another gift
-            but ITS OKAY HERE IS MUCH CUTER
-            MUEHEHEHEHHE.
-        </p>
+        <section class="message-card reminder-card" id="reminder" aria-labelledby="reminder-title" hidden>
+            <h2 id="reminder-title">A little reminder 💗</h2>
+            <p>
+                you will always be my beautiful girl no matter what happens between us,<br>
+                i will never ever leave you,<br>
+                AND HOWEVER FAR AWAAAY I WILL ALWALYS LOVEEEE YOUUUU,<br>
+                MUEHEHEHEHHEE.<br>
+                i adore you sm my beautiful girl. ❤️
+            </p>
+        </section>
 
-        <p>
-            I wanted to say thank you for every moment
-            we have shared this year, for every laugh
-            we laughed together, for every time we were
-            happy, for every time u have stood beside me
-            and supported me, and thank you for ur patience
-            with me. I REALLY APPRECIATE IT.
-        </p>
-
-        <p>
-            Alhamdulillah it's the second year with you
-            ya 3omri, and inshallah we will do it and
-            make it forever until we marry.
-        </p>
-
-        <p>
-            And may Allah make you my naseeb,
-            may Allah protect u and be with you,
-            may Allah guide you to the right way.
-        </p>
-
-        <p>
-            And a little reminder:
-            YOU ARE SO PRETTY LIKE OMG,
-            and beautiful, smart, cute, such a kind soul,
-            sweetie cutie.
-        </p>
-
-        <p>
-            And u are my everything, 3omri, ro7i,
-            albi, 3yoni, my world, my other half,
-            literally my everything.
-        </p>
-
-        <p>
-            And in the end I love you so much ya 7ayati
-            and I pinky promise you to continue my life
-            forever with you, and I will try my best
-            to marry you inshallah, and I promise you
-            it WILL happen.
-        </p>
-
-        <h3>I love you so much mwah ❤️</h3>
-
-    </div>
-</div>
-
-
+        <footer>I love you so much mwah ❤️</footer>
+    </main>
     <script src="script.js"></script>
-
 </body>
 </html>
